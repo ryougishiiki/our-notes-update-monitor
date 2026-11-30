@@ -1,0 +1,10 @@
+{
+  "catalogVersion": "1.2.0.102.4b67831e",
+  "catalogVersionConfiguredFloor": "1.0.0.201",
+  "catalogVersionResolved": "1.2.0.102.4b67831e",
+  "catalogVersionSource": "master-anchor",
+  "gameVersion": null,
+  "masterManifestSha256": "0b9403534824552ec6b747508819bb261c34bde27e462fc97cf97b2a8d731c1a",
+  "masterResourceVersion": "1.2.0.102.4b67831e",
+  "masterVersion": "145f499ec006bdcf094547b3889e31bd"
+}
