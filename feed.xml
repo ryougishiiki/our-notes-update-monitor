@@ -2,7 +2,14 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:our-notes-update-feed</id>
   <title>Our Notes Update Feed</title>
-  <updated>2026-12-02T18:33:45Z</updated>
+  <updated>2026-12-09T13:45:21Z</updated>
+  <entry>
+    <id>urn:our-notes-update:intl-caedba87241a0c80</id>
+    <title>Our Notes data update · intl · MINOR</title>
+    <updated>2026-12-09T13:45:21Z</updated>
+    <summary>Assets +662 ~0 -324; Master +6 ~0 -0; charts +4 ~0 -0</summary>
+    <link rel="alternate" href="api/events/intl-caedba87241a0c80.json" />
+  </entry>
   <entry>
     <id>urn:our-notes-update:intl-d322ac626ae1bd46</id>
     <title>Our Notes data update · intl · MINOR</title>
