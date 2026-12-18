@@ -1,0 +1,386 @@
+{
+  "assets": {
+    "added": [
+      {
+        "after": {
+          "bundle": "fbb4700d9b32_58064eddd0b67f0c29cdc811d5fe02de",
+          "category": "movie",
+          "crc": 1620580229,
+          "hash": "245d0bc07b24fcf546121eceaa05bf99",
+          "internalId": "cri_assets_cri_video_homelanding_gacha_crimv_viewer_error_log_245d0bc07b24fcf546121eceaa05bf99.bundle/asset/Android/dummy.net/https:/",
+          "key": "cri_assets_cri_video_homelanding_gacha_crimv_viewer_error_log_245d0bc07b24fcf546121eceaa05bf99.bundle",
+          "resourceType": "IAssetBundleResource.ResourceProviders.ResourceManagement.UnityEngine",
+          "size": 1361,
+          "url": "https://l14-prod-hk-patch-sirius.gamerfusiontech.com/prod/hk_27f3c91e8b62d6056c7a19f2e83b6d10/asset/Android/cri_assets_cri_video_homelanding_gacha_crimv_viewer_error_log_245d0bc07b24fcf546121eceaa05bf99.bundle"
+        },
+        "key": "cri_assets_cri_video_homelanding_gacha_crimv_viewer_error_log_245d0bc07b24fcf546121eceaa05bf99.bundle"
+      },
+      {
+        "after": {
+          "bundle": "dc1ff7bbd4a12b5f58538ca853a7daa0",
+          "category": "unknown",
+          "crc": 0,
+          "hash": "49fe7d4af72c0a6892670d2fee46d677",
+          "internalId": "embbuildtempanchor_assets_all.bundle/{UnityEngine.AddressableAssets.Addressables.RuntimePath}/Android",
+          "key": "embbuildtempanchor_assets_all_49fe7d4af72c0a6892670d2fee46d677.bundle",
+          "resourceType": "IAssetBundleResource.ResourceProviders.ResourceManagement.UnityEngine",
+          "size": 83416,
+          "url": "https://l14-prod-hk-patch-sirius.gamerfusiontech.com/prod/hk_27f3c91e8b62d6056c7a19f2e83b6d10/asset/Android/embbuildtempanchor_assets_all.bundle"
+        },
+        "key": "embbuildtempanchor_assets_all_49fe7d4af72c0a6892670d2fee46d677.bundle"
+      },
+      {
+        "after": {
+          "bundle": "838967b5830c_606de03938e21b9d447d0043afb8a713",
+          "category": "event",
+          "crc": 1829385148,
+          "hash": "a386f43e3a6012c5777f9ffcd4b76d14",
+          "internalId": "image_assets_image_carouselhelp_help_eventtop_00009_0_a386f43e3a6012c5777f9ffcd4b76d14.bundle/asset/Android/dummy.net/https:/",
+          "key": "image_assets_image_carouselhelp_help_eventtop_00009_0_a386f43e3a6012c5777f9ffcd4b76d14.bundle",
+          "resourceType": "IAssetBundleResource.ResourceProviders.ResourceManagement.UnityEngine",
+          "size": 539393,
+          "url": "https://l14-prod-hk-patch-sirius.gamerfusiontech.com/prod/hk_27f3c91e8b62d6056c7a19f2e83b6d10/asset/Android/image_assets_image_carouselhelp_help_eventtop_00009_0_a386f43e3a6012c5777f9ffcd4b76d14.bundle"
+        },
+        "key": "image_assets_image_carouselhelp_help_eventtop_00009_0_a386f43e3a6012c5777f9ffcd4b76d14.bundle"
+      },
+      {
+        "after": {
+          "bundle": "ad39be4c0695_d23ae0e2181e7e68f66e276ae7c0037c",
+          "category": "event",
+          "crc": 2855864829,
+          "hash": "f77164f8c526e957d1d6a08ab7230d53",
+          "internalId": "image_assets_image_carouselhelp_help_eventtop_00009_1_f77164f8c526e957d1d6a08ab7230d53.bundle/asset/Android/dummy.net/https:/",
+          "key": "image_assets_image_carouselhelp_help_eventtop_00009_1_f77164f8c526e957d1d6a08ab7230d53.bundle",
+          "resourceType": "IAssetBundleResource.ResourceProviders.ResourceManagement.UnityEngine",
+          "size": 529964,
+          "url": "https://l14-prod-hk-patch-sirius.gamerfusiontech.com/prod/hk_27f3c91e8b62d6056c7a19f2e83b6d10/asset/Android/image_assets_image_carouselhelp_help_eventtop_00009_1_f77164f8c526e957d1d6a08ab7230d53.bundle"
+        },
+        "key": "image_assets_image_carouselhelp_help_eventtop_00009_1_f77164f8c526e957d1d6a08ab7230d53.bundle"
+      },
+      {
+        "after": {
+          "bundle": "ec811fc0e23a_aff40a51bb5c39831f090998d5491c6c",
+          "category": "event",
+          "crc": 2239002411,
+          "hash": "1dcb10e71f6cf21c2be78b84d28d89ad",
+          "internalId": "image_assets_image_carouselhelp_help_eventtop_00009_2_1dcb10e71f6cf21c2be78b84d28d89ad.bundle/asset/Android/dummy.net/https:/",
+          "key": "image_assets_image_carouselhelp_help_eventtop_00009_2_1dcb10e71f6cf21c2be78b84d28d89ad.bundle",
+          "resourceType": "IAssetBundleResource.ResourceProviders.ResourceManagement.UnityEngine",
+          "size": 520488,
+          "url": "https://l14-prod-hk-patch-sirius.gamerfusiontech.com/prod/hk_27f3c91e8b62d6056c7a19f2e83b6d10/asset/Android/image_assets_image_carouselhelp_help_eventtop_00009_2_1dcb10e71f6cf21c2be78b84d28d89ad.bundle"
+        },
+        "key": "image_assets_image_carouselhelp_help_eventtop_00009_2_1dcb10e71f6cf21c2be78b84d28d89ad.bundle"
+      },
+      {
+        "after": {
+          "bundle": "4b6b18f76d09_41733fdeecc2be2a2bb109f1ac8113f2",
+          "category": "event",
+          "crc": 3511189763,
+          "hash": "1a0d15eedbc5b82de94988904d16b640",
+          "internalId": "image_assets_image_carouselhelp_help_eventtop_00009_3_1a0d15eedbc5b82de94988904d16b640.bundle/asset/Android/dummy.net/https:/",
+          "key": "image_assets_image_carouselhelp_help_eventtop_00009_3_1a0d15eedbc5b82de94988904d16b640.bundle",
+          "resourceType": "IAssetBundleResource.ResourceProviders.ResourceManagement.UnityEngine",
+          "size": 506410,
+          "url": "https://l14-prod-hk-patch-sirius.gamerfusiontech.com/prod/hk_27f3c91e8b62d6056c7a19f2e83b6d10/asset/Android/image_assets_image_carouselhelp_help_eventtop_00009_3_1a0d15eedbc5b82de94988904d16b640.bundle"
+        },
+        "key": "image_assets_image_carouselhelp_help_eventtop_00009_3_1a0d15eedbc5b82de94988904d16b640.bundle"
+      },
+      {
+        "after": {
+          "bundle": "d59072eb28c5_3ad44ac01a067678e3cd681fa66f0d6a",
+          "category": "event",
+          "crc": 3172881936,
+          "hash": "ebd56b72b3010642f195db0d6da86b16",
+          "internalId": "image_assets_image_carouselhelp_help_eventtop_00009_4_ebd56b72b3010642f195db0d6da86b16.bundle/asset/Android/dummy.net/https:/",
+          "key": "image_assets_image_carouselhelp_help_eventtop_00009_4_ebd56b72b3010642f195db0d6da86b16.bundle",
+          "resourceType": "IAssetBundleResource.ResourceProviders.ResourceManagement.UnityEngine",
+          "size": 469828,
+          "url": "https://l14-prod-hk-patch-sirius.gamerfusiontech.com/prod/hk_27f3c91e8b62d6056c7a19f2e83b6d10/asset/Android/image_assets_image_carouselhelp_help_eventtop_00009_4_ebd56b72b3010642f195db0d6da86b16.bundle"
+        },
+        "key": "image_assets_image_carouselhelp_help_eventtop_00009_4_ebd56b72b3010642f195db0d6da86b16.bundle"
+      },
+      {
+        "after": {
+          "bundle": "684fc69542ec_51ea772c6a062f5e5e991896765b181f",
+          "category": "unknown",
+          "crc": 1269360960,
+          "hash": "ab538d75375e25312833e3bf5b607b25",
+          "internalId": "loginbonus_assets_loginbonus_sprite_loginbonus_00004_ab538d75375e25312833e3bf5b607b25.bundle/asset/Android/dummy.net/https:/",
+          "key": "loginbonus_assets_loginbonus_sprite_loginbonus_00004_ab538d75375e25312833e3bf5b607b25.bundle",
+          "resourceType": "IAssetBundleResource.ResourceProviders.ResourceManagement.UnityEngine",
+          "size": 523944,
+          "url": "https://l14-prod-hk-patch-sirius.gamerfusiontech.com/prod/hk_27f3c91e8b62d6056c7a19f2e83b6d10/asset/Android/loginbonus_assets_loginbonus_sprite_loginbonus_00004_ab538d75375e25312833e3bf5b607b25.bundle"
+        },
+        "key": "loginbonus_assets_loginbonus_sprite_loginbonus_00004_ab538d75375e25312833e3bf5b607b25.bundle"
+      }
+    ],
+    "changed": [],
+    "removed": [
+      {
+        "before": {
+          "bundle": "056ab147d02e_58064eddd0b67f0c29cdc811d5fe02de",
+          "category": "movie",
+          "crc": 3338766574,
+          "hash": "58bc509c8f18c457a291baa3ffef3733",
+          "internalId": "cri_assets_cri_video_homelanding_gacha_crimv_viewer_error_log_58bc509c8f18c457a291baa3ffef3733.bundle/asset/Android/dummy.net/https:/",
+          "key": "cri_assets_cri_video_homelanding_gacha_crimv_viewer_error_log_58bc509c8f18c457a291baa3ffef3733.bundle",
+          "resourceType": "IAssetBundleResource.ResourceProviders.ResourceManagement.UnityEngine",
+          "size": 1361,
+          "url": "https://l14-prod-hk-patch-sirius.gamerfusiontech.com/prod/hk_27f3c91e8b62d6056c7a19f2e83b6d10/asset/Android/cri_assets_cri_video_homelanding_gacha_crimv_viewer_error_log_58bc509c8f18c457a291baa3ffef3733.bundle"
+        },
+        "key": "cri_assets_cri_video_homelanding_gacha_crimv_viewer_error_log_58bc509c8f18c457a291baa3ffef3733.bundle"
+      },
+      {
+        "before": {
+          "bundle": "be3755e05640d38fbdf1dcce4719021b",
+          "category": "unknown",
+          "crc": 0,
+          "hash": "f3f44e1f96c6469fbba888ab4081435c",
+          "internalId": "embbuildtempanchor_assets_all.bundle/{UnityEngine.AddressableAssets.Addressables.RuntimePath}/Android",
+          "key": "embbuildtempanchor_assets_all_f3f44e1f96c6469fbba888ab4081435c.bundle",
+          "resourceType": "IAssetBundleResource.ResourceProviders.ResourceManagement.UnityEngine",
+          "size": 83416,
+          "url": "https://l14-prod-hk-patch-sirius.gamerfusiontech.com/prod/hk_27f3c91e8b62d6056c7a19f2e83b6d10/asset/Android/embbuildtempanchor_assets_all.bundle"
+        },
+        "key": "embbuildtempanchor_assets_all_f3f44e1f96c6469fbba888ab4081435c.bundle"
+      },
+      {
+        "before": {
+          "bundle": "2b7afcd32bf6_606de03938e21b9d447d0043afb8a713",
+          "category": "event",
+          "crc": 476403317,
+          "hash": "186b685edff346d7bdf3af2ad090280d",
+          "internalId": "image_assets_image_carouselhelp_help_eventtop_00009_0_186b685edff346d7bdf3af2ad090280d.bundle/asset/Android/dummy.net/https:/",
+          "key": "image_assets_image_carouselhelp_help_eventtop_00009_0_186b685edff346d7bdf3af2ad090280d.bundle",
+          "resourceType": "IAssetBundleResource.ResourceProviders.ResourceManagement.UnityEngine",
+          "size": 540747,
+          "url": "https://l14-prod-hk-patch-sirius.gamerfusiontech.com/prod/hk_27f3c91e8b62d6056c7a19f2e83b6d10/asset/Android/image_assets_image_carouselhelp_help_eventtop_00009_0_186b685edff346d7bdf3af2ad090280d.bundle"
+        },
+        "key": "image_assets_image_carouselhelp_help_eventtop_00009_0_186b685edff346d7bdf3af2ad090280d.bundle"
+      },
+      {
+        "before": {
+          "bundle": "ea2f8533ae02_d23ae0e2181e7e68f66e276ae7c0037c",
+          "category": "event",
+          "crc": 1610617047,
+          "hash": "2c64beaa41acae521ddc56303e5df54b",
+          "internalId": "image_assets_image_carouselhelp_help_eventtop_00009_1_2c64beaa41acae521ddc56303e5df54b.bundle/asset/Android/dummy.net/https:/",
+          "key": "image_assets_image_carouselhelp_help_eventtop_00009_1_2c64beaa41acae521ddc56303e5df54b.bundle",
+          "resourceType": "IAssetBundleResource.ResourceProviders.ResourceManagement.UnityEngine",
+          "size": 529213,
+          "url": "https://l14-prod-hk-patch-sirius.gamerfusiontech.com/prod/hk_27f3c91e8b62d6056c7a19f2e83b6d10/asset/Android/image_assets_image_carouselhelp_help_eventtop_00009_1_2c64beaa41acae521ddc56303e5df54b.bundle"
+        },
+        "key": "image_assets_image_carouselhelp_help_eventtop_00009_1_2c64beaa41acae521ddc56303e5df54b.bundle"
+      },
+      {
+        "before": {
+          "bundle": "f080a0ecac20_aff40a51bb5c39831f090998d5491c6c",
+          "category": "event",
+          "crc": 15083798,
+          "hash": "5592090a2784330f72a9a32d223c0a75",
+          "internalId": "image_assets_image_carouselhelp_help_eventtop_00009_2_5592090a2784330f72a9a32d223c0a75.bundle/asset/Android/dummy.net/https:/",
+          "key": "image_assets_image_carouselhelp_help_eventtop_00009_2_5592090a2784330f72a9a32d223c0a75.bundle",
+          "resourceType": "IAssetBundleResource.ResourceProviders.ResourceManagement.UnityEngine",
+          "size": 518450,
+          "url": "https://l14-prod-hk-patch-sirius.gamerfusiontech.com/prod/hk_27f3c91e8b62d6056c7a19f2e83b6d10/asset/Android/image_assets_image_carouselhelp_help_eventtop_00009_2_5592090a2784330f72a9a32d223c0a75.bundle"
+        },
+        "key": "image_assets_image_carouselhelp_help_eventtop_00009_2_5592090a2784330f72a9a32d223c0a75.bundle"
+      },
+      {
+        "before": {
+          "bundle": "61d0bdf23748_41733fdeecc2be2a2bb109f1ac8113f2",
+          "category": "event",
+          "crc": 2380971781,
+          "hash": "fd206e1cf5d92399a38e40d682d82a96",
+          "internalId": "image_assets_image_carouselhelp_help_eventtop_00009_3_fd206e1cf5d92399a38e40d682d82a96.bundle/asset/Android/dummy.net/https:/",
+          "key": "image_assets_image_carouselhelp_help_eventtop_00009_3_fd206e1cf5d92399a38e40d682d82a96.bundle",
+          "resourceType": "IAssetBundleResource.ResourceProviders.ResourceManagement.UnityEngine",
+          "size": 508703,
+          "url": "https://l14-prod-hk-patch-sirius.gamerfusiontech.com/prod/hk_27f3c91e8b62d6056c7a19f2e83b6d10/asset/Android/image_assets_image_carouselhelp_help_eventtop_00009_3_fd206e1cf5d92399a38e40d682d82a96.bundle"
+        },
+        "key": "image_assets_image_carouselhelp_help_eventtop_00009_3_fd206e1cf5d92399a38e40d682d82a96.bundle"
+      },
+      {
+        "before": {
+          "bundle": "0aa5256db787_3ad44ac01a067678e3cd681fa66f0d6a",
+          "category": "event",
+          "crc": 3970991044,
+          "hash": "4562c53f74f9963247c0362a9bbb562e",
+          "internalId": "image_assets_image_carouselhelp_help_eventtop_00009_4_4562c53f74f9963247c0362a9bbb562e.bundle/asset/Android/dummy.net/https:/",
+          "key": "image_assets_image_carouselhelp_help_eventtop_00009_4_4562c53f74f9963247c0362a9bbb562e.bundle",
+          "resourceType": "IAssetBundleResource.ResourceProviders.ResourceManagement.UnityEngine",
+          "size": 464635,
+          "url": "https://l14-prod-hk-patch-sirius.gamerfusiontech.com/prod/hk_27f3c91e8b62d6056c7a19f2e83b6d10/asset/Android/image_assets_image_carouselhelp_help_eventtop_00009_4_4562c53f74f9963247c0362a9bbb562e.bundle"
+        },
+        "key": "image_assets_image_carouselhelp_help_eventtop_00009_4_4562c53f74f9963247c0362a9bbb562e.bundle"
+      },
+      {
+        "before": {
+          "bundle": "ac68a85d9335_51ea772c6a062f5e5e991896765b181f",
+          "category": "unknown",
+          "crc": 973894022,
+          "hash": "df2cb97d301941e5fa40806804de0afa",
+          "internalId": "loginbonus_assets_loginbonus_sprite_loginbonus_00004_df2cb97d301941e5fa40806804de0afa.bundle/asset/Android/dummy.net/https:/",
+          "key": "loginbonus_assets_loginbonus_sprite_loginbonus_00004_df2cb97d301941e5fa40806804de0afa.bundle",
+          "resourceType": "IAssetBundleResource.ResourceProviders.ResourceManagement.UnityEngine",
+          "size": 523944,
+          "url": "https://l14-prod-hk-patch-sirius.gamerfusiontech.com/prod/hk_27f3c91e8b62d6056c7a19f2e83b6d10/asset/Android/loginbonus_assets_loginbonus_sprite_loginbonus_00004_df2cb97d301941e5fa40806804de0afa.bundle"
+        },
+        "key": "loginbonus_assets_loginbonus_sprite_loginbonus_00004_df2cb97d301941e5fa40806804de0afa.bundle"
+      }
+    ]
+  },
+  "categories": {
+    "event": {
+      "added": 5,
+      "changed": 0,
+      "removed": 5
+    },
+    "movie": {
+      "added": 1,
+      "changed": 0,
+      "removed": 1
+    },
+    "unknown": {
+      "added": 2,
+      "changed": 0,
+      "removed": 2
+    }
+  },
+  "charts": {
+    "added": [],
+    "changed": [],
+    "removed": []
+  },
+  "detectedAt": "2026-12-18T19:59:31Z",
+  "id": "intl-8955a4f04cde65ee",
+  "masterChanges": [],
+  "schema": "our-notes-update-event/1",
+  "server": "intl",
+  "severity": "MINOR",
+  "snapshot": {
+    "path": "snapshots/intl-0d9bb48b9cb12277",
+    "revision": "intl-0d9bb48b9cb12277"
+  },
+  "songs": {
+    "added": [],
+    "changed": [],
+    "removed": []
+  },
+  "source": {
+    "catalogAfter": "ab2867dd49eb55029bdc7ecd139b0cd9",
+    "catalogBefore": "7a144a90feccc370bcb48af6773e1351",
+    "catalogMasterAlignment": {
+      "catalogNamedChartCount": 484,
+      "catalogNamedWithoutMaster": [
+        "live_assets_live_musicscore_dev_gekisou_music_32d602978010b945e4e87610f7bbd330.bundle",
+        "live_assets_live_musicscore_dev_score_1step_default_formation_music_501cf83dd417cfcb012b8ad70ab484d6.bundle",
+        "live_assets_live_musicscore_dev_trace_guide_music_fb8fc80534a020126702f9d127ede949.bundle",
+        "live_assets_live_musicscore_option_main_preview_e1ab96d2d0693f67e2d1a169c39e7298.bundle",
+        "live_assets_live_musicscore_performance_music_expert_7c5c1da77be9346c06091a5826764926.bundle",
+        "live_assets_live_musicscore_short_music_9425d6268f1d486b6c94d2982a44910a.bundle",
+        "live_assets_live_musicscore_short_music_expert_b4876b17b8891cede6a0df7fd5d83981.bundle",
+        "live_assets_live_musicscore_short_music_hard_ee30e1c05cf3ab276bdf395d078ecd4a.bundle",
+        "live_assets_live_musicscore_short_music_normal_bcc8ccc0b8eeb6998f3f35a95deb3c40.bundle",
+        "live_assets_live_musicscore_timing_adjust_0d4f51e4e2c9447bb9927b4b205660c2.bundle",
+        "live_assets_live_musicscore_tut_flick2_50f374124f3208269363516d9acc43fd.bundle",
+        "live_assets_live_musicscore_tut_flick_f88c90bd3619be6413710cd49a8f75f2.bundle",
+        "live_assets_live_musicscore_tut_slide2_cc3ec2b549c9de2024b53da594d1320a.bundle",
+        "live_assets_live_musicscore_tut_slide_2d57962bbb93fc4055150692c9e5a8f8.bundle",
+        "live_assets_live_musicscore_tut_tap2_d883422305ca77864f26d70566161639.bundle",
+        "live_assets_live_musicscore_tut_tap_1d0b4e8131264fabe9a6a37f66d002ab.bundle",
+        "live_assets_live_musicscore_tutorial_flick_f254e058b1066ced2589447aa16cc58e.bundle",
+        "live_assets_live_musicscore_tutorial_gekisou_3b6901de447d8a61dce410522a9d75aa.bundle",
+        "live_assets_live_musicscore_tutorial_slide_15a0b492784fe5985b6dfc1ce3e94f63.bundle",
+        "live_assets_live_musicscore_tutorial_tap_d00c568a90ea0be38d28216d6c02373a.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank1numberatlas_sp_gekisou_no1score_0_cb99f6d97cb2c0725f8aad7994bf1ac5.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank1numberatlas_sp_gekisou_no1score_1_297c293eabfbb8d2194ee37b526ab5b7.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank1numberatlas_sp_gekisou_no1score_2_437bb22b3eb114dc64c5968339694057.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank1numberatlas_sp_gekisou_no1score_3_cc916316bc2330fe22f3263a7b229a5e.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank1numberatlas_sp_gekisou_no1score_4_882e0ffc4ecca28b85943f7c71dca254.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank1numberatlas_sp_gekisou_no1score_5_38c5f298f822c0f8a509b199640626f4.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank1numberatlas_sp_gekisou_no1score_6_cbebb36335e95190f95ae6a858ae1acc.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank1numberatlas_sp_gekisou_no1score_7_e33652b3ea2e939e9ae69a60f0d33173.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank1numberatlas_sp_gekisou_no1score_8_a01022496415a2342b92b4efa5d2ac0b.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank1numberatlas_sp_gekisou_no1score_9_66aff9559ac75a2e855b3e09750eb7cc.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank1numberatlas_sp_gekisou_no1score_cross_a0c3a5f81773f393e51cb03b4c2c23a2.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank1numberatlas_sp_gekisou_no1score_percent_9022865ccd0a5e996027c7a21f145012.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank2numberatlas_sp_gekisou_no2score_0_8e76c3302b738a5cf27a1ff9793665dc.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank2numberatlas_sp_gekisou_no2score_1_8e7812d815f9b840e8ac7ee9c088ea20.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank2numberatlas_sp_gekisou_no2score_2_f79ca1071350597b3fd7224ec583b45e.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank2numberatlas_sp_gekisou_no2score_3_ed721720911b973d39365a1dd707e83e.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank2numberatlas_sp_gekisou_no2score_4_67f0058d720b420c98b4db2a5b93a86a.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank2numberatlas_sp_gekisou_no2score_5_cffb9857a1adf2aaf7425ba0b7851ef7.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank2numberatlas_sp_gekisou_no2score_6_1a6af10061f7aff0336476ed55d4add9.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank2numberatlas_sp_gekisou_no2score_7_285d55f57080af4fcb33d7eb011b5e1f.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank2numberatlas_sp_gekisou_no2score_8_0147eeb890b39f896e624de4141748ea.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank2numberatlas_sp_gekisou_no2score_9_d6a6c3b8a1707b787771dad638801097.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank2numberatlas_sp_gekisou_no2score_cross_185bf0b51217edf19dbdf6d4cee8a00d.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank2numberatlas_sp_gekisou_no2score_percent_16707d10591708e902f6267346ce7938.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank3numberatlas_sp_gekisou_no3score_0_5dd7208d66b1cec142a1b1dfc00ecf39.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank3numberatlas_sp_gekisou_no3score_1_a88f15efca099cf9894bdc2de446ec1b.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank3numberatlas_sp_gekisou_no3score_2_ad2df2447b24d635697e92e772220da4.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank3numberatlas_sp_gekisou_no3score_3_4b79cd248561106a98d5b433a79e0a6a.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank3numberatlas_sp_gekisou_no3score_4_043568bed51283ea8bb2f250b7eb192b.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank3numberatlas_sp_gekisou_no3score_5_d57241e2c405a5ef665b71f691550132.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank3numberatlas_sp_gekisou_no3score_6_7c4aac016caccb81334e54ee09c674a2.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank3numberatlas_sp_gekisou_no3score_7_217ee83f420ecd71ae84bbdc2fede5cb.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank3numberatlas_sp_gekisou_no3score_8_bdbb6f59304bd3b41c3e434965b1d369.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank3numberatlas_sp_gekisou_no3score_9_335030b37371edabf695bb749821a8bc.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank3numberatlas_sp_gekisou_no3score_cross_992695431f5fad8b8c164a7cbef926c9.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourank3numberatlas_sp_gekisou_no3score_percent_d2e45f4b5f2da7e7d7d72ce839919e8f.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourankothernumberatlas_sp_gekisou_score_0_5640bb0f7acbe5153d5d627535481ab2.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourankothernumberatlas_sp_gekisou_score_1_2e974fb279f6b1dc9b3c2f9094a5d92d.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourankothernumberatlas_sp_gekisou_score_2_709185247c63461b39ae2eac92831e5b.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourankothernumberatlas_sp_gekisou_score_3_29ca7d174d68df07ed72c13a660656b1.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourankothernumberatlas_sp_gekisou_score_4_7eff9cba2150759bf683148afc3f0dfb.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourankothernumberatlas_sp_gekisou_score_5_8c9ca27eee5fde28cdfd19f4a872badf.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourankothernumberatlas_sp_gekisou_score_6_b5785f261f9521fbfc7342ca968e7e31.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourankothernumberatlas_sp_gekisou_score_7_20430ed84fefc0d40462effdbad2f0a4.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourankothernumberatlas_sp_gekisou_score_8_3288393c0755840f70226251a2c3bb91.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourankothernumberatlas_sp_gekisou_score_9_211bb09688f86b49f046d009d4cf9e56.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourankothernumberatlas_sp_gekisou_score_cross_d7818f38aaddbc5582fde02ce343744b.bundle",
+        "live_assets_live_uispriteassets_atlassources_gekisourankothernumberatlas_sp_gekisou_score_percent_d3fe1b335f36e0fcf4e2549e2ddbb239.bundle"
+      ],
+      "masterReferencedChartCount": 416,
+      "masterReferencesWithoutCatalog": [],
+      "status": "CATALOG_PRELOADED_CHARTS"
+    },
+    "catalogVersionAfter": "1.3.0.301.4b31eb62",
+    "catalogVersionBefore": "1.3.0.300.75937fa0",
+    "catalogVersionSourceAfter": "master-anchor",
+    "catalogVersionSourceBefore": "master-anchor",
+    "gameVersionAfter": null,
+    "gameVersionBefore": null,
+    "masterAfter": "19b4bcb0f69ca0cf235de32bbdb70cc25a1939b247d54327177c7031efde6825",
+    "masterAuthority": "official",
+    "masterBefore": "19b4bcb0f69ca0cf235de32bbdb70cc25a1939b247d54327177c7031efde6825",
+    "masterIndexAfter": "d15e43f5f5388d396235b9d1dc9df25ba0adc98d0527b4d78c9f953e3c047bf9",
+    "masterIndexBefore": "47f11443d8beeb7987cb1fe4e288b82fc0e7d076d6d8b383f3620a92c6e7c5aa",
+    "masterManifestSha256After": "7f76f38cf9795f423b31b798d2d2d2c527d2ab5b2f1805d9f89abeeb59e4d634",
+    "masterManifestSha256Before": "7f76f38cf9795f423b31b798d2d2d2c527d2ab5b2f1805d9f89abeeb59e4d634",
+    "masterResourceVersionAfter": "1.3.0.301.4b31eb62",
+    "masterResourceVersionBefore": "1.3.0.300.75937fa0",
+    "masterSource": "official-master-cdn",
+    "masterVersionAfter": "c203427fb96b0f5909913ec1234a3978",
+    "masterVersionBefore": "c203427fb96b0f5909913ec1234a3978",
+    "mirrorRevision": "ae1dbe39866afc2c0e527abfa234149e08697ed8b903a67934364bb7b32257df",
+    "mirrorStatus": "MIRROR_LAG_CONFIRMED",
+    "resourceManifestAfter": "ab2867dd49eb55029bdc7ecd139b0cd9",
+    "resourceManifestBefore": "7a144a90feccc370bcb48af6773e1351"
+  },
+  "summary": {
+    "assetsAdded": 8,
+    "assetsChanged": 0,
+    "assetsRemoved": 8,
+    "chartsAdded": 0,
+    "chartsChanged": 0,
+    "chartsRemoved": 0,
+    "masterAdded": 0,
+    "masterChanged": 0,
+    "masterRemoved": 0,
+    "songsAdded": 0,
+    "songsChanged": 0,
+    "songsRemoved": 0
+  }
+}
