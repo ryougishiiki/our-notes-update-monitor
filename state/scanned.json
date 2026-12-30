@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T12:02:09Z",
+  "checkedAt": "2026-12-30T08:32:51Z",
   "provenance": {
     "catalog": "official-cdn-hash",
     "catalogVersionSource": "master-anchor",
@@ -11,15 +11,15 @@
   "schema": "our-notes-probe/1",
   "server": "intl",
   "sources": {
-    "catalogHash": "97a6d4f3b49e1a5e476f0db78285470c",
-    "catalogVersion": "1.4.0.101.a53b4451",
+    "catalogHash": "56e9a8bbc8d483d485ec02c6fdb1cb50",
+    "catalogVersion": "1.4.0.102.b7a66c82",
     "catalogVersionConfiguredFloor": "1.0.0.201",
-    "catalogVersionResolved": "1.4.0.101.a53b4451",
+    "catalogVersionResolved": "1.4.0.102.b7a66c82",
     "gameVersion": null,
-    "masterManifestSha256": "5f73f5d20c57359c41f9e7e23d887f226633e0558d7a7bbc97f2f0ceea260d98",
-    "masterResourceVersion": "1.4.0.101.a53b4451",
-    "masterRevision": "010c0af94ea3b5d0ea7bdd9bebf3763356b664946562a8b43d0b2992cc30e279",
-    "masterVersion": "a308231b501dec36804fbc145e6e2286",
-    "resourceManifestRevision": "97a6d4f3b49e1a5e476f0db78285470c"
+    "masterManifestSha256": "f6e37315ef9c37bfaf4c32f5af4a6f704a5cf9eadca433ab82b4a22756f94ea6",
+    "masterResourceVersion": "1.4.0.102.b7a66c82",
+    "masterRevision": "9d8b5d53452e3ab3178ae9004ed4432ec04eb75c1bfb8502cc2dccfdcf47a937",
+    "masterVersion": "6a1f4b585ff51c5d82eeafaa3d73d9ba",
+    "resourceManifestRevision": "56e9a8bbc8d483d485ec02c6fdb1cb50"
   }
 }

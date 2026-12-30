@@ -1,6 +1,27 @@
 {
-  "count": 33,
+  "count": 34,
   "events": [
+    {
+      "detectedAt": "2026-12-30T08:32:51Z",
+      "id": "intl-e96d0d12d407f886",
+      "server": "intl",
+      "severity": "MINOR",
+      "summary": {
+        "assetsAdded": 3,
+        "assetsChanged": 0,
+        "assetsRemoved": 2,
+        "chartsAdded": 0,
+        "chartsChanged": 0,
+        "chartsRemoved": 0,
+        "masterAdded": 0,
+        "masterChanged": 0,
+        "masterRemoved": 0,
+        "songsAdded": 0,
+        "songsChanged": 0,
+        "songsRemoved": 0
+      },
+      "url": "intl-e96d0d12d407f886.json"
+    },
     {
       "detectedAt": "2026-12-28T12:02:09Z",
       "id": "intl-1968a9aab072d0e1",
