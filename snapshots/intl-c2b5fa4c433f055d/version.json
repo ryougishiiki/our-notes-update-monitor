@@ -1,0 +1,10 @@
+{
+  "catalogVersion": "1.4.0.104.85970677",
+  "catalogVersionConfiguredFloor": "1.0.0.201",
+  "catalogVersionResolved": "1.4.0.104.85970677",
+  "catalogVersionSource": "master-anchor",
+  "gameVersion": null,
+  "masterManifestSha256": "2f27d19a933b65d5ca128a1b0979def6718f3955129df66d51d3cdd94a93aa28",
+  "masterResourceVersion": "1.4.0.104.85970677",
+  "masterVersion": "d16d950b3e23497cd1ac3795cb918767"
+}
